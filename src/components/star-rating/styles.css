@@ -1,0 +1,13 @@
+.star-rating{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.active{
+    color: #fff000;
+    cursor: pointer;
+}
+
+.inactive{
+    color: #000000;
+}
