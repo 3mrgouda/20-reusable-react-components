@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import useSWR from "swr";
-import "./styles.css";
 import { GoTriangleLeft, GoTriangleRight } from "react-icons/go";
+import "./styles.css";
 
 export default function ImageSlider({ url, page = 1, limit = 5 }) {
   const [currentSlide, setCurrentSlide] = useState(0);
