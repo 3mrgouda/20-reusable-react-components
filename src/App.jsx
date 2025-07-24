@@ -4,6 +4,7 @@ import Coursera from "./components/coursera";
 import FeedbackForm from "./components/feedback-form";
 import ImageSlider from "./components/image-slider";
 import LoadMoreData from "./components/load-more-data";
+import QRCodeGenerator from "./components/QR-generator";
 import RandomColor from "./components/random-color";
 import StarRating from "./components/star-rating";
 import TreeView from "./components/tree-view";
@@ -24,6 +25,7 @@ function App() {
       <TreeView menus={menus} />
       <Coursera />
       <FeedbackForm />
+      <QRCodeGenerator/>
     </>
   );
 }
