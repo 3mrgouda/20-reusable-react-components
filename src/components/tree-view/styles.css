@@ -3,3 +3,6 @@
   width: 350px;
   background-color: rgb(0, 71, 110);
 }
+html{
+  /* filter: invert(1); */
+}

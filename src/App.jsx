@@ -3,6 +3,7 @@ import Accordian from "./components/accordian";
 import Coursera from "./components/coursera";
 import FeedbackForm from "./components/feedback-form";
 import ImageSlider from "./components/image-slider";
+import LightDarkMode from "./components/light-dark-mode";
 import LoadMoreData from "./components/load-more-data";
 import QRCodeGenerator from "./components/QR-generator";
 import RandomColor from "./components/random-color";
@@ -26,6 +27,7 @@ function App() {
       <Coursera />
       <FeedbackForm />
       <QRCodeGenerator/>
+      <LightDarkMode/>
     </>
   );
 }
