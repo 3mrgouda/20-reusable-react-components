@@ -21,7 +21,6 @@ export default function LoadMoreData() {
         setLoading(false);
       }
     } catch (error) {
-      console.log(error);
       setLoading(false);
     }
   }

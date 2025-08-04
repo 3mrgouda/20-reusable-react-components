@@ -7,10 +7,14 @@ import LightDarkMode from "./components/light-dark-mode";
 import LoadMoreData from "./components/load-more-data";
 import QRCodeGenerator from "./components/QR-generator";
 import RandomColor from "./components/random-color";
+import ScrollIndicator from "./components/scroll-indicator";
 import StarRating from "./components/star-rating";
 import TreeView from "./components/tree-view";
-import menus from "./components/tree-view/data"
-
+import menus from "./components/tree-view/data";
+// console.log(document.body.offsetHeight, window.innerHeight , window.innerWidth);
+function handleScrollIndicator() {
+  document.body.offsetHeight;
+}
 function App() {
   return (
     <>
@@ -26,8 +30,9 @@ function App() {
       <TreeView menus={menus} />
       <Coursera />
       <FeedbackForm />
-      <QRCodeGenerator/>
-      <LightDarkMode/>
+      <QRCodeGenerator />
+      <LightDarkMode />
+      <ScrollIndicator getUrl={"https://dummyjson.com/products?limit=100"} />
     </>
   );
 }
