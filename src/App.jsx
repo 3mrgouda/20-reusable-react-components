@@ -4,6 +4,7 @@ import Coursera from "./components/coursera";
 import ModalTest from "./components/custom-modal-popup/modal-test";
 import TabsTest from "./components/custom-tabs/tabs-test";
 import FeedbackForm from "./components/feedback-form";
+import GithubProfilFinder from "./components/github-profile-finder";
 import ImageSlider from "./components/image-slider";
 import LightDarkMode from "./components/light-dark-mode";
 import LoadMoreData from "./components/load-more-data";
@@ -34,6 +35,7 @@ function App() {
       <ScrollIndicator getUrl={"https://dummyjson.com/products?limit=100"} />
       <TabsTest />
       <ModalTest />
+      <GithubProfilFinder />
     </>
   );
 }
