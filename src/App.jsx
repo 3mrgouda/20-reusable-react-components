@@ -11,6 +11,7 @@ import LoadMoreData from "./components/load-more-data";
 import QRCodeGenerator from "./components/QR-generator";
 import RandomColor from "./components/random-color";
 import ScrollIndicator from "./components/scroll-indicator";
+import SearchAutoCompleteApi from "./components/search-auto-complete-api";
 import StarRating from "./components/star-rating";
 import TreeView from "./components/tree-view";
 import menus from "./components/tree-view/data";
@@ -36,6 +37,7 @@ function App() {
       <TabsTest />
       <ModalTest />
       <GithubProfilFinder />
+      <SearchAutoCompleteApi />
     </>
   );
 }
