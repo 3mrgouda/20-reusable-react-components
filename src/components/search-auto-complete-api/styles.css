@@ -1,0 +1,10 @@
+.search-autocomplete-container {
+  text-align: center;
+  margin: 0 auto;
+  width: 90%;
+  aspect-ratio: 1/0.5;
+  max-width: 1000px;
+  padding: 20px;
+  border-radius: 8px;
+  border: white 1px solid;
+}
