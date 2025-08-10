@@ -27,7 +27,6 @@ export default function ScrollIndicator({ getUrl }) {
             style={{ width: `${scrollPercentage}%` }}
           ></div>
         </div>
-        <h2>Custom Scroll Indicator</h2>
       </div>
     </div>
   );
